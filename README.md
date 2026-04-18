@@ -1,13 +1,13 @@
 # Sailesh101<h1 align="center">Hi 👋, I'm Sailesh Kumar Saini</h1>
-<h3 align="center">A Passionate man of Art1fi3ial Intelligence</h3>
+<h3 align="center">ML Engineer focused on building scalable AI systems and real-world applications</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=saileshsaini&label=Profile%20views&color=0e75b6&style=flat" alt="saileshsaini" /> </p>
 
 - 🔭 I’m currently working on **Attend AI**
 
-- 🌱 I’m currently learning **Python and ML**
+- 🌱 I’m currently learning **Working with Python, Machine Learning, and NLP systems**
 
-- 📝 I regularly write articles on [Machine learning and leetcode](Machine learning and leetcode)
+- 📝 I write about Machine Learning and problem-solving on LeetCode
 
 - 📫 How to reach me **sainishailesh902@gmail.com**
 
